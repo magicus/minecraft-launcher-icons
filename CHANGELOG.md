@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0+26.4 - 2026-12-13
+
+### Added
+
+- Support Minecraft version 26.4, "Deep Freeze"
+  - The new icon uses a packed ice bricks icon as overlay
+
 ## 1.1.0+26.3 - 2026-09-18
 
 ### Added
